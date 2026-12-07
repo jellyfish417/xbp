@@ -170,6 +170,9 @@ section h2 {
 .note-five {
   background: linear-gradient(135deg, #eff8ee, #f8f1d4);
 }
+.note-six {
+  background: linear-gradient(135deg, #d9dbf3, #f4fafb);
+}
 
 .note-info {
   display: flex;
