@@ -1,0 +1,303 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@400;500;700&display=swap');
+
+* {
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: 'Zen Maru Gothic', sans-serif;
+    color: #755875;
+    background: linear-gradient(135deg, #FFF7FC, #F5EEFF, #FFF0F8);
+}
+
+/* ヘッダー */
+header {
+    background: linear-gradient(120deg, #EFB6D6, #CBB6EE);
+    padding: 35px 20px 20px;
+    text-align: center;
+    color: white;
+}
+
+.top-small {
+    letter-spacing: 4px;
+    font-size: 13px;
+}
+
+header h1 {
+    font-size: 43px;
+    letter-spacing: 3px;
+    margin: 10px 0;
+    text-shadow: 2px 3px 8px #B987C4;
+}
+
+.subtitle {
+    letter-spacing: 4px;
+    font-size: 17px;
+}
+
+nav {
+    margin-top: 30px;
+}
+
+nav a {
+    display: inline-block;
+    color: white;
+    text-decoration: none;
+    margin: 5px 15px;
+    font-size: 13px;
+    letter-spacing: 2px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #815A91;
+    transform: translateY(-3px);
+}
+
+/* メインビジュアル */
+.hero {
+    position: relative;
+    text-align: center;
+    padding: 100px 20px;
+    overflow: hidden;
+    background:
+        radial-gradient(circle, white 1.5px, transparent 2px),
+        linear-gradient(135deg, #F9D9EB, #E6D8FF, #FFF0F8);
+    background-size: 35px 35px, cover;
+}
+
+.sparkle {
+    color: white;
+    font-size: 35px;
+    letter-spacing: 20px;
+}
+
+.hero-label {
+    color: #B27CB7;
+    font-size: 13px;
+    letter-spacing: 4px;
+}
+
+.hero h2 {
+    color: #D77EAF;
+    font-size: 48px;
+    line-height: 1.5;
+    text-shadow: 2px 3px 10px white;
+}
+
+.hero-text {
+    color: #99759E;
+}
+
+.main-button {
+    display: inline-block;
+    background: linear-gradient(90deg, #E99AC5, #BCA0E8);
+    color: white;
+    text-decoration: none;
+    padding: 14px 35px;
+    border-radius: 40px;
+    margin-top: 20px;
+    box-shadow: 0 5px 15px #D8B5D9;
+    transition: 0.3s;
+}
+
+.main-button:hover {
+    transform: scale(1.07);
+    box-shadow: 0 5px 22px #C99BCB;
+}
+
+.bottom-sparkle {
+    margin-top: 35px;
+}
+
+/* セクション */
+.section {
+    max-width: 950px;
+    margin: 85px auto;
+    padding: 0 25px;
+    text-align: center;
+}
+
+.section-number {
+    color: #B38AC9;
+    font-size: 13px;
+    letter-spacing: 4px;
+}
+
+.section h2 {
+    color: #D77EAF;
+    font-size: 29px;
+    letter-spacing: 2px;
+    margin: 10px 0;
+}
+
+.section-title {
+    font-size: 17px;
+    color: #92749C;
+    margin-bottom: 30px;
+}
+
+/* 白いカード */
+.white-card {
+    background: rgba(255, 255, 255, 0.95);
+    padding: 40px;
+    border-radius: 25px;
+    box-shadow: 0 7px 25px rgba(181, 137, 185, 0.15);
+    text-align: left;
+    line-height: 2;
+    transition: 0.3s;
+}
+
+.white-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 28px rgba(181, 137, 185, 0.23);
+}
+
+/* 画像 */
+.game-image,
+.idea-image {
+    text-align: center;
+    margin-top: 25px;
+}
+
+.game-image img,
+.idea-image img {
+    width: 100%;
+    max-width: 700px;
+    height: auto;
+    border-radius: 15px;
+}
+
+.image-caption {
+    text-align: center;
+    font-size: 13px;
+    color: #AE91B3;
+}
+
+/* 制作過程 */
+.white-card h3 {
+    color: #D27DAB;
+    font-size: 18px;
+}
+
+.step-line {
+    width: 100%;
+    height: 1px;
+    background: #EAD7EB;
+    margin: 25px 0;
+}
+
+.prompt-box {
+    background: #FFF0F8;
+    border-left: 5px solid #E7A2C8;
+    border-radius: 12px;
+    padding: 20px 25px;
+    margin-top: 20px;
+}
+
+.prompt-box span {
+    color: #CB78A8;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+/* コード */
+.code-window {
+    background: #332D3D;
+    border-radius: 15px;
+    overflow: hidden;
+    margin-top: 25px;
+}
+
+.code-header {
+    background: #494052;
+    color: #F4D7EE;
+    padding: 12px 20px;
+    display: flex;
+    justify-content: space-between;
+    font-size: 13px;
+}
+
+pre {
+    color: #F9E6F5;
+    padding: 25px;
+    margin: 0;
+    overflow-x: auto;
+    font-size: 13px;
+    line-height: 1.8;
+    text-align: left;
+}
+
+/* YouTube */
+.movie-card {
+    text-align: center;
+}
+
+.movie-button {
+    display: inline-block;
+    background: linear-gradient(90deg, #E99AC5, #B99CE6);
+    color: white;
+    text-decoration: none;
+    padding: 15px 40px;
+    border-radius: 40px;
+    margin-top: 20px;
+    box-shadow: 0 5px 15px #DEC0E7;
+    transition: 0.3s;
+}
+
+.movie-button:hover {
+    transform: scale(1.06);
+}
+
+/* フッター */
+footer {
+    background: linear-gradient(120deg, #EFB6D6, #CBB6EE);
+    color: white;
+    text-align: center;
+    padding: 45px 20px;
+}
+
+footer h2 {
+    letter-spacing: 3px;
+}
+
+.footer-star {
+    font-size: 30px;
+}
+
+.copyright {
+    font-size: 11px;
+    letter-spacing: 3px;
+    margin-top: 25px;
+}
+
+/* スマホ対応 */
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 29px;
+    }
+
+    .hero h2 {
+        font-size: 34px;
+    }
+
+    nav a {
+        margin: 7px;
+    }
+
+    .section {
+        margin: 55px auto;
+        padding: 0 15px;
+    }
+
+    .white-card {
+        padding: 23px;
+    }
+
+    .section h2 {
+        font-size: 24px;
+    }
+}
