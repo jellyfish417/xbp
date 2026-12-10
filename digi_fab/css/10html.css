@@ -1,0 +1,175 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Arial", "Noto Sans JP", sans-serif;
+  background-color: #ffffff;
+  color: #333333;
+  line-height: 1.8;
+}
+
+/* ヘッダー */
+header {
+  text-align: center;
+  padding: 45px 20px;
+  border-bottom: 1px solid #eeeeee;
+}
+
+header h1 {
+  font-size: 30px;
+  letter-spacing: 4px;
+}
+
+header p {
+  font-size: 11px;
+  color: #999999;
+  letter-spacing: 3px;
+}
+
+/* 全体 */
+main {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0 25px;
+}
+
+section {
+  padding: 75px 0;
+  border-bottom: 1px solid #eeeeee;
+}
+
+section h2 {
+  font-size: 25px;
+  letter-spacing: 2px;
+  text-align: center;
+}
+
+.subtitle {
+  text-align: center;
+  color: #999999;
+  font-size: 13px;
+  margin-bottom: 30px;
+}
+
+/* TOP */
+.top {
+  text-align: center;
+}
+
+.top h2 {
+  font-size: 32px;
+  margin-bottom: 5px;
+}
+
+.top p {
+  color: #888888;
+  margin-bottom: 30px;
+}
+
+.top img {
+  width: 100%;
+  display: block;
+}
+
+/* ABOUT */
+.about > p:last-child {
+  max-width: 650px;
+  margin: 0 auto;
+  text-align: center;
+  color: #666666;
+}
+
+/* POV */
+.pov img {
+  width: 100%;
+  display: block;
+}
+
+/* GALLERY */
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.gallery-grid img {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: contain;
+  background-color: #f5f5f5;
+  display: block;
+}
+
+/* STL */
+.stl {
+  text-align: center;
+}
+
+.stl > p:not(.subtitle) {
+  color: #777777;
+  margin-bottom: 25px;
+}
+
+.stl a {
+  display: inline-block;
+  padding: 13px 35px;
+  border: 1px solid #333333;
+  color: #333333;
+  text-decoration: none;
+  font-size: 13px;
+  letter-spacing: 2px;
+  transition: 0.3s;
+}
+
+.stl a:hover {
+  background-color: #333333;
+  color: white;
+}
+
+/* フッター */
+footer {
+  text-align: center;
+  padding: 30px;
+  color: #aaaaaa;
+  font-size: 11px;
+  letter-spacing: 2px;
+}
+
+/* スマホ */
+@media (max-width: 600px) {
+  header h1 {
+    font-size: 24px;
+  }
+
+  .top h2 {
+    font-size: 25px;
+  }
+
+  section {
+    padding: 50px 0;
+  }
+
+  .gallery-grid {
+    gap: 10px;
+  }
+}
+.gallery-item {
+  text-align: center;
+}
+
+.gallery-item p {
+  margin-top: 10px;
+  font-size: 14px;
+  color: #666666;
+}
+.gallery-description {
+  text-align: center;
+  margin-top: 30px;
+  font-size: 14px;
+  color: #666666;
+  line-height: 2;
+}
